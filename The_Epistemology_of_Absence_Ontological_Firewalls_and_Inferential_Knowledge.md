@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-16
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398640
 **Subject:** Consciousness Studies
@@ -154,4 +154,4 @@ These dimensions are shielded by ontological firewalls, boundaries that are not 
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Epistemology of Absence: Ontological Firewalls and Inferential Knowledge*. TUOS Press. ORCID: 0009-0008-2558-4897. https://doi.org/10.5281/zenodo.18398640
+Dion Fryson, Ph.D. (2024). *The Epistemology of Absence: Ontological Firewalls and Inferential Knowledge*. TUOS Press. ORCID: 0009-0008-2558-4897. https://doi.org/10.5281/zenodo.18398640
